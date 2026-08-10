@@ -1,0 +1,25 @@
+Patient Name: John Doe
+Age: 54
+Date: 2026-05-10
+
+History:
+Patient reports chest pain, shortness of breath, and mild fever for two days.
+Past history includes hypertension and diabetes.
+
+Diagnosis:
+Possible pneumonia with uncontrolled blood glucose.
+
+Medications:
+Metformin 500 mg twice daily.
+Azithromycin 500 mg once daily for three days.
+Paracetamol 650 mg as needed for fever.
+
+Lab Results:
+Blood Glucose: 245 mg/dL
+WBC Count: 14500 cells/uL
+Temperature: 101.4 F
+Oxygen Saturation: 92%
+
+Recommendation:
+Follow up after 3 days. Seek emergency care if breathing difficulty increases.
+
