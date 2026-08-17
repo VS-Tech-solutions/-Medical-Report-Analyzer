@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Medical Report Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <h1>Medical Report Analyzer</h1>
+        <textarea id="reportText" rows="16" placeholder="Paste medical report text here"></textarea>
+        <button id="analyzeButton">Analyze Report</button>
+      </section>
+
+      <section class="panel">
+        <h2>Results</h2>
+        <div id="status">Start the API, paste a report, then analyze.</div>
+        <pre id="results"></pre>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
